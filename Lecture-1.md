@@ -35,7 +35,7 @@ In 1986, North Korea hired 25 Russian instructors to train "cyber-warriors". The
 ## Morris Worm (1988)
 The "Worm" program was created by Robert T. Morris a suspended Cornell University student. It paralyzed an estimate of 6000 computers linked to the internet network. It disabled computers nationwide, was simply intended to enter computers, there was an error in the program that caused it to go haywire. Morris designed the software program to break into the Internet. The program gathered passwords from universities, without permission decoded them to ensure that the worm would spread widely, and it took steps to make the worm harmless and protect it from easy eradication. Once he released it, he had no control over it. Morris faced up to 5 years in prison and a $250.000 fine.
 
-## 0.000.000 Citibank Attack - Vladimir Levin (1994)
+## 10.000.000 Citibank Attack - Vladimir Levin (1994)
 In 1994, Russian hackers broke into Citibank electronic money transfer and stole more than $10.000.000 by wiring it to accounts around the world. The first successful penetration by a hacker into the system. At least 6 people were arrested in the scheme. The criminals gained access by exploiting the telecommunications network and compromising valid user IDs and passwords.
 
 ## Melissa Email Worm (1999)
